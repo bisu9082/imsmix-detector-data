@@ -46,7 +46,7 @@ NICE   = {"match": "Correct name", "merge": "Merged / ambiguous",
           "oos_none": "Off-list, no output", "seen": "Detected,\nno name recorded"}
 ORDER_V = ["match", "merge", "class", "mismatch", "oos", "seen", "missed", "oos_none"]
 
-AGENTS = ["GA","GB","GD","GF","VX","HD","HN3","Lewisite","CK","AC","CG","DPGME","MS"]
+AGENTS = ["GA","GB","GD","GF","VX","HD","HN3","Lewisite","CK","AC","CG","DPGME","MeS"]
 GROUPS = [("Nerve",0,5),("Blister",5,8),("Blood / choking",8,11),("Simulants",11,13)]
 
 def short(s):
@@ -85,7 +85,13 @@ for x in r3:
     elif len(norm) == 1 and norm[0] == x["agent"]:  v = "match"
     elif x["agent"] in norm:                        v = "merge"   # right name, but ambiguous
     else:                                           v = "mismatch"
-    imsb[(x["mode"], x["agent"])] = (v, short(x["reported_species"]))
+    _lab = short(x["reported_species"])
+    # Reviewer 1, Q6(2): the second nerve-agent name beside VX in STD mode is
+    # recorded as GB on the display but as GA or GB in the operator summary,
+    # so the identity of that second name is not established by the record.
+    if (x["mode"], x["agent"]) == ("STD", "VX"):
+        _lab = _lab + "\u2020"
+    imsb[(x["mode"], x["agent"])] = (v, _lab)
 
 # ---- DMS ----
 r4 = list(csv.DictReader(open(_D("table4_dms_single.csv"), encoding="utf-8-sig")))

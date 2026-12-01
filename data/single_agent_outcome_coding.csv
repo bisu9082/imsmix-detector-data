@@ -11,7 +11,7 @@ IMS-B,CWA,CK,CK(8),Y,correct name,Y
 IMS-B,CWA,AC,AC(8) or CK(8),Y,named with a second name,Y
 IMS-B,CWA,CG,CK(8); Lewisite(1),N,"off-list, agent name",Y
 IMS-B,CWA,DPGME,GB(5),N,"off-list, agent name",Y
-IMS-B,CWA,MS,HD(7),N,"off-list, agent name",Y
+IMS-B,CWA,MeS,HD(7),N,"off-list, agent name",Y
 IMS-B,STD,GA,GA(4),Y,correct name,Y
 IMS-B,STD,GB,GB(6),Y,correct name,Y
 IMS-B,STD,GD,GD/GF(6),Y,named with a second name,Y
@@ -24,7 +24,7 @@ IMS-B,STD,CK,TIC(8),Y,class label only,Y
 IMS-B,STD,AC,TIC(8),Y,class label only,Y
 IMS-B,STD,CG,TIC(8); Lewisite(3),Y,name of a different agent,Y
 IMS-B,STD,DPGME,GB(5),N,"off-list, agent name",Y
-IMS-B,STD,MS,HD(5/6),N,"off-list, agent name",Y
+IMS-B,STD,MeS,HD(5/6),N,"off-list, agent name",Y
 DMS,CWA,GA,,Y,no output,Y
 DMS,CWA,GB,,Y,no output,Y
 DMS,CWA,GD,,Y,no output,Y
@@ -37,7 +37,7 @@ DMS,CWA,CK,,Y,no output,Y
 DMS,CWA,AC,,Y,no output,Y
 DMS,CWA,CG,,N,"off-list, no output",Y
 DMS,CWA,DPGME,,N,"off-list, no output",Y
-DMS,CWA,MS,,N,"off-list, no output",Y
+DMS,CWA,MeS,,N,"off-list, no output",Y
 DMS,TIC,GA,,N,"off-list, no output",Y
 DMS,TIC,GB,,N,"off-list, no output",Y
 DMS,TIC,GD,,N,"off-list, no output",Y
@@ -50,4 +50,4 @@ DMS,TIC,CK,,Y,"detected, no name recorded",Y
 DMS,TIC,AC,,Y,"detected, no name recorded",Y
 DMS,TIC,CG,,N,"off-list, no output",Y
 DMS,TIC,DPGME,,N,"off-list, no output",Y
-DMS,TIC,MS,,N,"off-list, no output",Y
+DMS,TIC,MeS,,N,"off-list, no output",Y

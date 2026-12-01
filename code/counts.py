@@ -93,12 +93,12 @@ for r in bm_rows:
     mixes.setdefault(r["mixture"], []).append(r)
 # Substances that present to IMS-A as blister agents. The set is read off
 # IMS-A's OWN single-agent data, not from what another instrument named: in
-# blood/choking mode presented alone, HD, HN3, Lewisite and MS each triggered
+# blood/choking mode presented alone, HD, HN3, Lewisite and MeS each triggered
 # the self-switch and CK, AC and CG each did not (table2_imsA_single.csv).
 # The set is therefore defined by the single-agent conditions and then
 # applied to the mixtures, rather than read off the mixture result it is
 # used to explain.
-BLISTER = ("HD", "HN3", "LEWISITE", "MS")
+BLISTER = ("HD", "HN3", "LEWISITE", "MeS")
 def _sw(rs):   return any("switch" in (r["note"] or "").lower() for r in rs)
 def _lew(name): return "lewisite" in name.lower()
 def _blis(name): return any(c.upper() in BLISTER for c in name.split("+"))

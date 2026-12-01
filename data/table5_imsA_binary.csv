@@ -44,6 +44,6 @@ no,mixture,mode,detect_time_s,display,note
 15,AC+CK,nerve,,,instrument switched itself from blood/choking mode to blister mode
 15,AC+CK,blister,2.4,bar8,instrument switched itself from blood/choking mode to blister mode
 15,AC+CK,blood,2.2,bar7,instrument switched itself from blood/choking mode to blister mode
-16,DPGME+MS,nerve,2.2,bar6,instrument switched itself from blood/choking mode to blister mode
-16,DPGME+MS,blister,1.6,bar7,instrument switched itself from blood/choking mode to blister mode
-16,DPGME+MS,blood,1.6,bar8,instrument switched itself from blood/choking mode to blister mode
+16,DPGME+MeS,nerve,2.2,bar6,instrument switched itself from blood/choking mode to blister mode
+16,DPGME+MeS,blister,1.6,bar7,instrument switched itself from blood/choking mode to blister mode
+16,DPGME+MeS,blood,1.6,bar8,instrument switched itself from blood/choking mode to blister mode

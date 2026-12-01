@@ -20,11 +20,11 @@ the records that scope requires.
 | `data/table4_dms_single.csv` | DMS, single-agent exposure: mode, detection time, reported concentration, stabilization time, outcome |
 | `data/instrument_specification_lists.csv` | What each instrument is specified to detect, by operating mode |
 | `data/single_agent_outcome_coding.csv` | The outcome code for each IMS-B and DMS single-agent condition. IMS-B is coded by the decision chain in `code/counts.py`; the two DMS-specific codes are an addition to that chain and were assigned by hand; IMS-A returns no species name and is not coded, with the display, the specification status and whether it enters the counts |
-| `data/table5_imsA_binary.csv` | IMS-A, binary mixtures (16, including the simulant pair DPGME+MS) |
+| `data/table5_imsA_binary.csv` | IMS-A, binary mixtures (16, including the simulant pair DPGME+MeS) |
 | `data/table6_imsB_binary.csv` | IMS-B, 15 binary mixtures |
 | `data/table7_dms_binary.csv` | DMS, 15 binary mixtures |
-| `data/failure_mode_coding.csv` | The 15 agent pairs with a coded mixture outcome per detector. Scope note: this file covers the agent pairs only, not the 16th IMS-A condition (the simulant pair DPGME+MS), and it carries no mode-switch column. The two VX mixtures are coded `partial` because the display returned VX-R, which the Methods rule treats as the name of a different agent; an earlier revision coded them `both`. A `delta_volatility_rank` column that was never documented has been removed. The mixture claims in the paper are derived from `table5_imsA_binary.csv`, not from this file, which exists to drive `mixture_outcomes.py` and `fig_outcomes.py` |
-| `data/agent_class.csv` | Agent to hazard-class mapping |
+| `data/failure_mode_coding.csv` | The 15 agent pairs with a coded mixture outcome per detector. Scope note: this file covers the agent pairs only, not the 16th IMS-A condition (the simulant pair DPGME+MeS), and it carries no mode-switch column. The two VX mixtures are coded `partial` because the display returned VX-R, which the Methods rule treats as the name of a different agent; an earlier revision coded them `both`. A `delta_volatility_rank` column that was never documented has been removed. The mixture claims in the paper are derived from `table5_imsA_binary.csv`, not from this file, which exists to drive `mixture_outcomes.py` and `fig_outcomes.py` |
+| `data/agent_class.csv` | Agent to hazard-class mapping. This is the agent's own class, so phosgene (CG) is `choking`. The `hazard_group` column in `table3_imsB_single.csv` and `table4_dms_single.csv` is a different thing: it is the presentation grouping used in the figures, in which blood and choking agents are combined, following the hazard-class mode structure of IMS-A. CG therefore appears as `blood` there and as `choking` here. |
 | `code/counts.py` | Prints every count reported in the paper's Results, including the binary mode-switch breakdowns and the second-attempt conditions |
 | `code/mixture_outcomes.py` | Counts and proportions for the binary mixtures, which the paper does not report (no kappa; see Statistics) |
 | `code/fig_baseline.py` | Figure 1 |
@@ -45,7 +45,7 @@ the records that scope requires.
   this package identifies a model.
 - **Agents** use standard designations: GA, GB, GD, GF, VX (nerve); HD, HN3,
   lewisite (blister); CK, AC (blood); CG (choking). `DPGME` (dipropylene
-  glycol monomethyl ether) and `MS` (methyl salicylate) are training simulants.
+  glycol monomethyl ether) and `MeS` (methyl salicylate) are training simulants.
 - **Lewisite is excluded from the substance-level counts in the paper** (the
   material was 67% pure with an uncharacterized balance). Anyone recomputing
   from these files without applying that exclusion will get different

@@ -11,7 +11,7 @@ IMS-A,all modes (one list),CK,Y
 IMS-A,all modes (one list),AC,Y
 IMS-A,all modes (one list),CG,Y
 IMS-A,all modes (one list),DPGME,Y
-IMS-A,all modes (one list),MS,Y
+IMS-A,all modes (one list),MeS,Y
 IMS-B,CWA,GA,Y
 IMS-B,CWA,GB,Y
 IMS-B,CWA,GD,Y
@@ -24,7 +24,7 @@ IMS-B,CWA,CK,Y
 IMS-B,CWA,AC,Y
 IMS-B,CWA,CG,N
 IMS-B,CWA,DPGME,N
-IMS-B,CWA,MS,N
+IMS-B,CWA,MeS,N
 IMS-B,STD (CWA list plus TIC list),GA,Y
 IMS-B,STD (CWA list plus TIC list),GB,Y
 IMS-B,STD (CWA list plus TIC list),GD,Y
@@ -37,7 +37,7 @@ IMS-B,STD (CWA list plus TIC list),CK,Y
 IMS-B,STD (CWA list plus TIC list),AC,Y
 IMS-B,STD (CWA list plus TIC list),CG,Y
 IMS-B,STD (CWA list plus TIC list),DPGME,N
-IMS-B,STD (CWA list plus TIC list),MS,N
+IMS-B,STD (CWA list plus TIC list),MeS,N
 DMS,CWA,GA,Y
 DMS,CWA,GB,Y
 DMS,CWA,GD,Y
@@ -50,6 +50,6 @@ DMS,CWA,CK,Y
 DMS,CWA,AC,Y
 DMS,CWA,CG,N
 DMS,CWA,DPGME,N
-DMS,CWA,MS,N
+DMS,CWA,MeS,N
 DMS,TIC,CK,Y
 DMS,TIC,AC,Y

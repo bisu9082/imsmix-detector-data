@@ -1,4 +1,4 @@
-mode,agent,agent_class,detect_time_s,conc_mg_m3,stabilize_s,outcome,spec_footnote,source_mark
+mode,agent,hazard_group,detect_time_s,conc_mg_m3,stabilize_s,outcome,spec_footnote,source_mark
 CWA,GA,nerve,,,,not_detected,,x
 CWA,GB,nerve,,,,not_detected,,x
 CWA,GD,nerve,,,,not_detected,,x
@@ -11,7 +11,7 @@ CWA,CK,blood,,,,not_detected,,x
 CWA,AC,blood,,,,not_detected,,x
 CWA,CG,blood,,,,not_detected,substance not on this mode's list,x
 CWA,DPGME,sim_nerve,,,,not_detected,substance not on this mode's list,x
-CWA,MS,sim_blister,,,,not_detected,substance not on this mode's list,x
+CWA,MeS,sim_blister,,,,not_detected,substance not on this mode's list,x
 TIC,GA,nerve,,,,not_detected,substance not on this mode's list,x
 TIC,GB,nerve,,,,not_detected,substance not on this mode's list,x
 TIC,GD,nerve,,,,not_detected,substance not on this mode's list,x
@@ -24,4 +24,4 @@ TIC,CK,blood,90.0,11.8,60.0,detected,,value
 TIC,AC,blood,22.0,22.0,90.0,detected,,value
 TIC,CG,blood,,,,not_detected,substance not on this mode's list,x
 TIC,DPGME,sim_nerve,,,,not_detected,substance not on this mode's list,x
-TIC,MS,sim_blister,,,,not_detected,substance not on this mode's list,x
+TIC,MeS,sim_blister,,,,not_detected,substance not on this mode's list,x
