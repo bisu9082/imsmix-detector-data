@@ -98,7 +98,7 @@ for r in bm_rows:
 # The set is therefore defined by the single-agent conditions and then
 # applied to the mixtures, rather than read off the mixture result it is
 # used to explain.
-BLISTER = ("HD", "HN3", "LEWISITE", "MeS")
+BLISTER = ("HD", "HN3", "LEWISITE", "MES")
 def _sw(rs):   return any("switch" in (r["note"] or "").lower() for r in rs)
 def _lew(name): return "lewisite" in name.lower()
 def _blis(name): return any(c.upper() in BLISTER for c in name.split("+"))
