@@ -74,6 +74,13 @@ print(f"  blood/choking mode: {len(sw)} of {len(blood)} switched to blister "
 oos = [r for r in a if r["spec_detectable"] == "N"]
 print(f"  outside specification and alarmed anyway: "
       f"{', '.join(r['mode']+'/'+r['agent'] for r in oos)}")
+# The paper counts two of these as independent off-list alarms, not three: the
+# operator notes record that the instrument had already switched itself to the
+# blister mode for the blood/HN3 reading, so that alarm is the blister one
+# again rather than a separate case. The raw count is printed above; the
+# judgment is stated in the Results and is not applied here.
+print("    (the paper counts 2 independent cases: blood/HN3 is the blister "
+      "alarm again, after a recorded self-switch)")
 
 d = [r for r in rows("table4_dms_single.csv") if r["agent"] not in EXCLUDED]
 print("\nDMS (specification resolved per mode, as for IMS-B)")
